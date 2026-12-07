@@ -1,0 +1,6 @@
+{
+  "name": "project-folders",
+  "version": "0.1.0",
+  "description": "Organize your projects into nested folders (Personal › Gaming › EverQuest) in a pane beside the chat",
+  "types": "./types/index.d.ts"
+}
